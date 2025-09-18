@@ -1,0 +1,154 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Teal outer background */
+body {
+  background: #004d4d; /* teal blue border */
+  display: flex;
+  justify-content: center;
+}
+
+/* White inner content box */
+.container {
+  width: 1200px;
+  background: #f8f8f8;
+  min-height: 100vh; /* full height */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: white;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #005f5f;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.nav-links li a.active {
+  background: #005f5f;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 3px;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: bold;
+  color: #005f5f;
+}
+
+.logo span {
+  font-weight: normal;
+  color: #333;
+}
+
+/* Banner Section */
+.banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 60px;
+  gap: 50px;
+  flex-grow: 1;
+}
+
+/* Left text */
+.banner-left {
+  max-width: 450px;
+}
+
+.banner-left h1 {
+  font-size: 60px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.banner-left h1 span {
+  font-size: 80px;
+  color: #005f5f;
+  font-weight: bold;
+}
+
+.banner-left p {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  border: 2px solid #005f5f;
+  color: #005f5f;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #005f5f;
+  color: white;
+}
+
+/* Right images */
+.banner-right {
+  display: flex;
+  gap: 25px;
+}
+
+.banner-right img {
+  width: 250px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* Footer */
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #005f5f;
+  color: white;
+  padding: 15px 60px;
+}
+
+footer p {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.social-icons a {
+  color: white;
+  margin-left: 20px;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ddd;
+}
+
